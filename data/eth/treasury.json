@@ -2,7 +2,7 @@
   "chain": "ethereum",
   "chainId": 1,
   "treasuryAddress": "0x2Bc456799F3Cf071B10CE7216269471e0A40381a",
-  "generatedAt": "2026-11-29T19:16:07.706Z",
+  "generatedAt": "2026-11-30T01:26:46.309Z",
   "native": {
     "symbol": "ETH",
     "decimals": 18,
@@ -15,13 +15,23 @@
       "symbol": "USDT",
       "contract": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
       "decimals": 6,
-      "balanceRaw": "42890504292",
-      "balanceFormatted": "42890.504292",
+      "balanceRaw": "40401504292",
+      "balanceFormatted": "40401.504292",
       "explorerTokenUrl": "https://etherscan.io/token/0xdAC17F958D2ee523a2206206994597C13D831ec7"
     }
   },
   "recentTransfers": {
     "USDT": [
+      {
+        "hash": "0xef04cbf0537b03130aefd4d494b5abeb5e15c3699db6a4b1ef6852e8491e5ec3",
+        "timestamp": "2026-11-29T20:36:59.000Z",
+        "from": "0x2bc456799f3cf071b10ce7216269471e0a40381a",
+        "to": "0xce54fbc5738153ae19d8daa31792ab3b4afd90bf",
+        "direction": "out",
+        "amountRaw": "2489000000",
+        "amountFormatted": "2489.0",
+        "explorerTxUrl": "https://etherscan.io/tx/0xef04cbf0537b03130aefd4d494b5abeb5e15c3699db6a4b1ef6852e8491e5ec3"
+      },
       {
         "hash": "0x50d1c9e8e2bc6dfbb973e5594edbe28be947bffcfc39fc1565a892f4a6fa0e59",
         "timestamp": "2026-06-25T16:50:35.000Z",

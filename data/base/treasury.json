@@ -2,7 +2,7 @@
   "chain": "base",
   "chainId": 8453,
   "treasuryAddress": "0x2Bc456799F3Cf071B10CE7216269471e0A40381a",
-  "generatedAt": "2026-11-29T19:16:07.706Z",
+  "generatedAt": "2026-11-30T01:26:46.309Z",
   "native": {
     "symbol": "ETH",
     "decimals": 18,
@@ -15,13 +15,33 @@
       "symbol": "EQTY",
       "contract": "0xc71f37d9bf4c5d1e7fe4bccb97e6f30b11b37d29",
       "decimals": 18,
-      "balanceRaw": "16920772000000000000000000",
-      "balanceFormatted": "16920772.0",
+      "balanceRaw": "16490772000000000000000000",
+      "balanceFormatted": "16490772.0",
       "explorerTokenUrl": "https://basescan.org/token/0xc71f37d9bf4c5d1e7fe4bccb97e6f30b11b37d29"
     }
   },
   "recentTransfers": {
     "EQTY": [
+      {
+        "hash": "0x33964aea4f6aa2a91fa216f370c448bfd3e0ca5edab39184b4cb8781ac9e170a",
+        "timestamp": "2026-11-29T20:44:12.000Z",
+        "from": "0x2bc456799f3cf071b10ce7216269471e0a40381a",
+        "to": "0xef8bd0c5fa34b610b6f9f4c14c980aefdf5deb25",
+        "direction": "out",
+        "amountRaw": "10000000000000000000000",
+        "amountFormatted": "10000.0",
+        "explorerTxUrl": "https://basescan.org/tx/0x33964aea4f6aa2a91fa216f370c448bfd3e0ca5edab39184b4cb8781ac9e170a"
+      },
+      {
+        "hash": "0xe1626c5fa2413f26264bbec95cc2c244a002dff38dde96a3bed0959cfa21730f",
+        "timestamp": "2026-11-29T20:40:30.000Z",
+        "from": "0x2bc456799f3cf071b10ce7216269471e0a40381a",
+        "to": "0xce54fbc5738153ae19d8daa31792ab3b4afd90bf",
+        "direction": "out",
+        "amountRaw": "420000000000000000000000",
+        "amountFormatted": "420000.0",
+        "explorerTxUrl": "https://basescan.org/tx/0xe1626c5fa2413f26264bbec95cc2c244a002dff38dde96a3bed0959cfa21730f"
+      },
       {
         "hash": "0x9ea3567a7b32ffed97dd8eea83d4b3df83c053f5d7f0663195fa1f3e2735901a",
         "timestamp": "2026-05-01T11:53:55.000Z",
