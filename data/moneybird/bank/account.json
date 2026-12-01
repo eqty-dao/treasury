@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:39:45.711Z",
+  "generatedAt": "2026-12-01T02:11:42.425Z",
   "administrationId": "474057273126159366",
   "year": "2026",
   "financialAccount": {
@@ -12,8 +12,8 @@
     "updated_at": "2026-11-25T13:07:05.069Z"
   },
   "current": {
-    "month": "2026-11",
-    "openingBalance": "639.43",
+    "month": "2026-12",
+    "openingBalance": "593.29",
     "closingBalance": "593.29"
   },
   "totalsYtd": {
