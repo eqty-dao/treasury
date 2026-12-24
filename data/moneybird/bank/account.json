@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:31:01.370Z",
+  "generatedAt": "2026-12-24T18:47:03.153Z",
   "administrationId": "474057273126159366",
   "year": "2026",
   "financialAccount": {
@@ -9,17 +9,17 @@
     "currency": "EUR",
     "provider": null,
     "active": true,
-    "updated_at": "2026-12-01T17:08:58.813Z"
+    "updated_at": "2026-12-24T11:44:16.484Z"
   },
   "current": {
     "month": "2026-12",
     "openingBalance": "593.29",
-    "closingBalance": "593.59"
+    "closingBalance": "574.23"
   },
   "totalsYtd": {
-    "mutationCount": 31,
+    "mutationCount": 32,
     "cashReceivedTotal": "0",
     "cashPaidTotal": "0",
-    "netCashFlow": "568.65"
+    "netCashFlow": "549.29"
   }
 }
