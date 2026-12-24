@@ -2,7 +2,7 @@
   "chain": "ethereum",
   "chainId": 1,
   "treasuryAddress": "0x2Bc456799F3Cf071B10CE7216269471e0A40381a",
-  "generatedAt": "2026-12-24T03:18:18.523Z",
+  "generatedAt": "2026-12-24T11:30:55.300Z",
   "native": {
     "symbol": "ETH",
     "decimals": 18,
