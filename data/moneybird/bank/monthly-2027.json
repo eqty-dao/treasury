@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2027-01-01T00:41:07.359Z",
+  "year": "2027",
+  "financialAccountId": "474235471574075175",
+  "months": [
+    {
+      "month": "2027-01",
+      "period": "20270101..20270131",
+      "mutationCount": 0,
+      "openingBalance": "548.23",
+      "closingBalance": "548.23",
+      "cashReceivedTotal": "0",
+      "cashPaidTotal": "0",
+      "netCashFlow": "0",
+      "cashReceivedByLedgerAccount": {
+        "ledger_accounts": []
+      },
+      "cashPaidByLedgerAccount": {
+        "ledger_accounts": []
+      }
+    }
+  ]
+}
